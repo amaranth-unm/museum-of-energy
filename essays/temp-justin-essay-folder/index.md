@@ -7,8 +7,8 @@ header-image: images/rancho-seco.jpg
 header-title: Nuclear Energy
 header-tier: banner
 header-position: center 38%
-thumbnail: images/first-four-bulbs.jpeg
-summary: The first four light bulbs powered by nuclear energy in 1951.
+thumbnail: images/smiley-face.jpg
+summary: A Little smiley face for my first site edit!
 geo: [43.5197, -112.0469]
 placename: Argonne National Laboratory in Idaho
 medium: 
