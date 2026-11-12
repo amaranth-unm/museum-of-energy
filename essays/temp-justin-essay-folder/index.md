@@ -28,7 +28,7 @@ These 150 words are not the object of evaluation per se. And yet, I’ve spent t
   width="40%"
   caption="A typewriter, what does it look like?"
   alt-text="This is a typewriter, but like, it doesn't care about main stream word processing."
-  image-path="images/cochiti-west-drawling.png/"
+  image-path="images/cochiti-west-drawling.png"
 %}
 
 This is how you will create footnotes on your webpage.[^1]
