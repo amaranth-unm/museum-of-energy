@@ -23,7 +23,6 @@ tags:
 
 These 150 words are not the object of evaluation per se. And yet, I’ve spent the better part of three hours typing, deleting, and typing again – unsure of what I want to say. No doubt, this incessant dwelling fumbles the spirit of the assignment. However, the process of dwelling surfaced and verbalized a piece of my motivations for studying History. Interestingly, it’s the same idea on which my desire to write news rested and the same idea that pushed me to leave that work, and the same idea that animates my discomfort with LLMs and social media generally. I’d argue (on another platform) that publishing should be treated like a sacred act. Regardless of the length of the writing or size of the audience, I’d make the argument that, once someone chooses to publish something, they accept some kind of responsibility for that work. What responsibility, and what that responsibility obligates them to, I can’t say. For now, it’s enough to post this little journal entry here to serve as a guidepost for what follows.
 
-{%raw%}
 {% include images/figure.html
   class="right"
   width="40%"
@@ -31,7 +30,6 @@ These 150 words are not the object of evaluation per se. And yet, I’ve spent t
   alt-text="This is a typewriter, but like, it doesn't care about main stream word processing."
   image-path="images/cochiti-west-drawling.png/"
 %}
-{%endraw%}
 
 This is how you will create footnotes on your webpage.[^1]
 
