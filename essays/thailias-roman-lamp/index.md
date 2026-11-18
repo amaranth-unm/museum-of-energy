@@ -96,4 +96,13 @@ Today, electricity and artificial lighting are things many of us take for grante
 
 ## Bibliography
 
-- Author. *Title*. Publisher, Year.
+Amaranth Digital Humanities Studio @ UNM Amaranth  https://amaranth.unm.edu/ 
+
+Crossroads of culture, 400–1800 object spotlight #4 U-M LSA kelsey museum of archaeology  https://lsa.umich.edu/kelsey/exhibitions/special-exhibitions/big-object-spotlights/big-object-spotlight-4.html 
+
+Description and history of oil lamps Milwaukee Public Museum https://www.mpm.edu/research-collections/anthropology/anthropology-collections-research/mediterranean-oil-lamps/description-and-history-oil-lamps 
+
+Schwarzweiss Dienstleistungs GmbH Buy ancient oil lamp: Order now online: Roman Shop https://www.der-roemer-shop.de/Oil-Lamps 
+
+Oil lamp Escudo del Ministerio de Cultura https://www.cultura.gob.es/mnromano/en/colecciones/nuestras-colecciones/seleccion-piezas/lucerna.html 
+
