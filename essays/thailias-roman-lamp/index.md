@@ -23,6 +23,10 @@ tags:
 
 For my project, I chose the Roman oil lamp because it is a simple object that shows how people used energy in their everyday lives. I wanted to learn how people made light before electricity and how having light at night changed what they could do. I also wanted to compare Roman oil lamps with the lighting we use today and see how much things have changed over time.
 
+I Thought it would be interesting to take a before and after perspective by using the Roman oil lamp as my starting poimt. I wanted to learn how people made light before electricity, how access tp lighting affected people's daily lives, and how lighting eventually became connected to politics and power. I also wanted to look at if advancements in lighting technology actually benefited everyone equally. 
+
+
+## The History and Design of Roman Oil Lamps
 
 {% include images/figure-wrap.html
   image-path="images/lamp.jpg"
@@ -33,66 +37,59 @@ For my project, I chose the Roman oil lamp because it is a simple object that sh
   text="Roman oil lamps were made by shaping clay in molds and putting the two halves together. After adding holes for the oil and wick, the lamp was left to dry and then baked in a kiln to make it hard enough to use."
 %}
 
-## How Did Roman Oil Lamps Work? 
+Before electricity, people had to find other ways to see around when it got dark outside. Oil lamps existed before ancient Rome, but they were commonly used by the Romans. They were small enough to carry around, which made them useful in people's homes and other places. 
 
-Roman oil lamps were small lamps that held oil and used a wick to create a flame. The oil traveled through the wick, allowing it to burn and produce light. Most Roman lamps were made from clay, and some had different designs and decorations on top.
+Many Roman oil lamps were made by placing clay in molds and putting the two halves of it together. After adding holes for the oil and wick, the lamp was left to dry and then baked in a kiln. By using these molds made it easier to make multiple lamps at once. 
 
-These lamps were useful because people could carry them around and use them inside their homes. They gave people a way to have light after the sun went down instead of depending only on daylight. The light was not as bright as the lights we have today, but it still helped people see in the dark.
+The way these lamps worked was actually incredibly simple based on the technology we see today. They were used by pouring oil in the lamp and the wick would be submerged in oil, which allowed it to burn. Most people used olive oil for this since olives were grown a lot throughout the Mediterranean. The energy stored in the oil was used to produce light and heat. 
 
-Source: Milwaukee Public Museum, Description and History of Oil Lamps. 
+This made me start to think about how mcuh work went into having light in the first place. Someone had to make the lamp, grow the olives, produce the oil, and make the wicks. There seems to be a lot of moving parts involved than I originally thought when I was first looking into this. 
 
-## Everyday Life Before Electicity
+When I first thought of this object, I thought of an older version of a kerocene lamp. I wanted to look at how people used lighting before electricity became available and eventually became a way for governments to show political power. Learning more about Roma oil lamps made me realize how people were able to use the resources around them to solve everyday problems long before lighting became part of a larger political and economic system. 
 
-Before electricity, people depended mostly on sunlight during the day. When it got dark, they needed other ways to see if they wanted to keep doing things around their homes.
+Today, we don't really see where the energy that lights our homes comes from. With a Roman oil lamp, we can actually see where the fuel is stored and how it's being used. I think that's what makes this object interesting to look at when learning about the history of energy. 
 
-Oil lamps helped people with everyday activities like preparing food, making things, and doing other household tasks. However, they did not produce as much light as the lights we use today. People also had to make sure they had enough oil and that the wick was working properly.
+Source: Milwaukee Public Museum, Description and History of Oil Lamps; Museo Nacional de Arte Romano, Oil Lamp 
 
-I think the Roman oil lamp is interesting because it shows how something so simple could make a difference in people's lives. Having a source of light after sunset gave people more time to do things, even if the light was limited.
-
-Source: University of Michigan Kelsey Museum of Archaeology, Oil Lamps: Playing with Light and Darkness.
-
-## From Oil Lamps to Modern Lighting
-
-Lighting has changed a lot over time. Before electric lights became common, people used oil lamps and candles to light their homes. Later, kerosene lamps became popular because they provided another way to produce light without electricity.
-
-During the 1800s, improvements in lighting started changing how people worked and spent their time. Factories, stores, and other public places could stay open later because they had better ways to light their buildings. Eventually, electric lighting became more common and made it much easier to light homes, businesses, and streets.
-
-When comparing these different types of lighting, it is interesting to see that the changes were not just about making things brighter. Better lighting also changed how people worked, studied, and spent their free time. Today, we can turn on a light with a switch, but in the past, people had to depend on oil, candles, and other sources of light.
-
-Source: Smithsonian National Museum of American History, Extending the Day.
-
-## Lighting, Colonization, and Inequality
-
-As lighting technology spread around the world, it became connected to trade, colonization, and the growth of different countries. During colonization, some places gained access to new technologies like electricity, but not everyone benefited equally. Cities and businesses often received better infrastructure while other communities were left behind (Rural Electrification in the British Empire, 2018).
-
-Electricity also helped bring people together by making it easier to work, travel, and spend time outside after dark. However, even today, some families struggle with high power bills or unreliable electricity (World Bank, 2026).
-
-This shows that technology can improve people's lives but can also create inequality. Governments make decisions about where money is spent and which communities receive resources. I think lighting is a good example of how energy is not just about technology, but also about who has access to it and who gets left behind (Njoh, 2016).
-
-## Making A 3D Model 
-
-For this project, I used a Roman oil lamp as the inspiration for my 3D model. I wanted to choose something that was simple but had an important purpose in everyday life.
-
-Making the model also helped me understand the different parts of the lamp, including where the oil was stored, where the wick went, and where the flame burned. Even though we use very different types of lighting today, the Roman oil lamp is a good example of how people used the materials and technology they had to solve everyday problems.
-
-
+# Everyday Life Before Electricity
 
 {% include images/figure-wrap.html
-  image-path="images/3Dlamp.jpeg"
-  image-position="right"
-  image-width="42%"
-  alt-text="This 3D model was created with help from the Amaranth Lab at UNM."
-  caption="[https://amaranth.unm.edu/), open access."
-  text="The 3D model is a reddish-brown lamp with a flat, oval-shaped body. It has two openings on top, a raised design in the middle, and decorative lines along the sides. The surface is a little rough and uneven, but it still has the basic shape and details of a Roman oil lamp."
+image-path="images/usedlamp.jpg"
+image-position="left"
+image-width="42%"
+alt-text="A person lighting a hanging oil lamp with multiple wicks."
+caption="A depiction of how oil lamps were used before electricity."
+text="This image shows a person lighting an oil lamp that has multiple flames. Even with several flames burning, much of the room is still dark."
 %}
 
-## Conclusion
+It's hard for me to imagine what life would've been like without access to electricty. When it gets dark outside, I usually don't think much of it since I can simply turn a light on. However, this wasn't the case for people living in ancient Rome. 
 
-The Roman oil lamp is a good example of how people have used energy in their everyday lives for thousands of years. People needed light to do things after sunset, but the technology they had was very different from what we use today.
+Oil lamps gave people more time to do thing around their homes such as, preparing food, red, and spend quality time with their families after the sun comes down. However, they also had to make sure they had enough oil to even keep their lamps burning. 
 
-Learning about Roman oil lamps and comparing them with modern lighting helped me understand how much lighting has changed over time. It is not just about having brighter lights, but also about how people work, study, and spend their time. At the same time, not everyone has the same access to energy, even today.
+What I find extremely interesting about the second image is how dark the room still looks. There seems to be multiple flames burning, but they aren't producing as much light as we're used to today. people also had to be careful about where they placed their lamps since it could start a fire. 
 
-Today, electricity and artificial lighting are things many of us take for granted, but even a small oil lamp made a big difference in people's lives. This project helped me see how something as simple as a lamp can connect to bigger topics like technology, society, and inequality.
+This reminds me of Wolfgang Schivelbusch's reading, "Disenchanted Night". He talks about how people in medieval European cities would retunr to their homes when it got dark, and the gates of the cities would close at night. (Schivelbusch, 1988, pages 81-82). 
+
+Although this was a lot later than ancient Rome, I think it shows how much darkness affected people's lives for a long period of time. 
+
+Schivelbusch also talks about how lighting became connected to policing. In some European cities, people were required to carry a light if they were walking outside at night. Eventually, streetlights became another way for the authorities to maintain order and see what people were doing. (Schivelbusch, 1988, pages 82-87). 
+
+I always wondered how different people's lives were depending on how much oil they could afford. Someone who could afford multiple lamps probably had more chances to do things at night than others who could only afford enough oil for one lamp. 
+
+Even though Roman oil lamps didn't produce much light compared to what we have today, they still gave people more time to do things that they might not have been able to do without it. It makes me realize how much of our everyday lives depends on something as simple as having light. 
+
+Sources: Wolfgang Schivelbusch, Disenchanted Night: The Industrialization of Light in the Nineteenth Century (1988, pp. 81 to 87); University of Michigan Kelsey Museum of Archaeology, Crossroads of Culture, Object Spotlight #4; Milwaukee Public Museum, Description and History of Oil Lamps 
+
+# Making a 3D Model 
+
+{% include images/figure-wrap.html
+image-path="images/3Dlamp.jpeg"
+image-position="right"
+image-width="42%"
+alt-text="A 3D-printed Roman oil lamp created with help from the Amaranth Lab at UNM."
+caption="My 3D model of a Roman oil lamp, made with help from the Amaranth Digital Humanities Studio at UNM."
+text="The 3D model is a reddish-brown lamp with a flat, oval-shaped body. It has two openings on top, a raised design in the middle, and decorative lines along the sides. The surface is a little rough and uneven, but it still has the basic shape and details of a Roman oil lamp."
+%}
 
 ## Bibliography
 
