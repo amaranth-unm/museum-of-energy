@@ -23,7 +23,7 @@ tags:
 
 For my project, I chose the Roman oil lamp because it is a simple object that shows how people used energy in their everyday lives. I wanted to learn how people made light before electricity and how having light at night changed what they could do. I also wanted to compare Roman oil lamps with the lighting we use today and see how much things have changed over time.
 
-I Thought it would be interesting to take a before and after perspective by using the Roman oil lamp as my starting poimt. I wanted to learn how people made light before electricity, how access tp lighting affected people's daily lives, and how lighting eventually became connected to politics and power. I also wanted to look at if advancements in lighting technology actually benefited everyone equally. 
+I thought it would be interesting to take a before and after perspective by using the Roman oil lamp as my starting poimt. I wanted to learn how people made light before electricity, how access tp lighting affected people's daily lives, and how lighting eventually became connected to politics and power. I also wanted to look at if advancements in lighting technology actually benefited everyone equally. 
 
 
 ## The History and Design of Roman Oil Lamps
@@ -90,6 +90,40 @@ alt-text="A 3D-printed Roman oil lamp created with help from the Amaranth Lab at
 caption="My 3D model of a Roman oil lamp, made with help from the Amaranth Digital Humanities Studio at UNM."
 text="The 3D model is a reddish-brown lamp with a flat, oval-shaped body. It has two openings on top, a raised design in the middle, and decorative lines along the sides. The surface is a little rough and uneven, but it still has the basic shape and details of a Roman oil lamp."
 %}
+
+For this project, I was able to make a 3D model of a Roman oil lamp with help from the Amaranth Lab at UNM. I wanted to choose something that people used in their everyday lives instead of something that was only used for special events. 
+
+Making the model helped me understand the different parts of he lamp, including where the oil was stored, where the wick went, and where the flame would have burned. I think being able to physically see and hold the object made it easier to understand than just looking at pictures of it online. 
+
+Although, my 3D model isn't an actual Roman oil lamp, it still gives us an idea of what one would have looked like. It also gives other people the opportunity to look at the object without having to handle an actual historical artifact. 
+
+# Comparing the Past and Present
+
+Something I didn't really think about until working on this project was how I was using electricity to recreate an object that people used because they didn't have electricity. 
+
+The Romans used clay, molds, and kilns to make their lamps, while I was able to use a digital design and a 3D pronter. Both of these methods allow people to make multiple versions of the same object, but the way they're made is completely different. 
+
+I think it's interesting how much technology has changed, even when we're trying to recreate something from thousands of years ago. It also makes me wonder what people living in ancient Rome would think if they could see how we're making replicas of the objects the used in their everyday lives. 
+
+Although we no longer depend on oil lamps to see at night, we still depend on energy. The difference is that we don't always see where that energy comes from. When someone used an oil lamp, they could see how much oil they had left. Today, I can turnon a light without knowing much about where the electricity is coming from, or how much is left. 
+
+# From Oil Lamps to Modern Lighting 
+
+Lighting has changed a lot over time. Before electric lights became common, people used oil lamps, candles, gaslights, and kerosene lamps. 
+
+In Disenchanted Night, Schivelbusch talks about how electric arc lights were much brighter than gaslights. However, these lights were expensive, and they could also be so bright that they were uncomfortable to look at. Because of their cost, they were only used in certain areas. (Schivelbusch, 1988, pages 118-120). 
+
+I found this interesting because I usually associate imporovements in technology with making people's lives easier. But, even something like making lights brighter came with its own problems. 
+
+Another reading that reminded me of this project was David Nye's American Illumination. He talks about how lighting was used during political events, presidential inaugurations, and celebrations in the United States. 
+
+Instead of just using light to see at night, people started using it to celebrate events and show how technologically advanced their country was. 
+
+I wouldn't have originally connected something like a Roman oil lamp to politics. Butm looking at how lighting has changed over time has helped me understand how something that started as a way to see in the dark could eventually become a way for governments to show their power. 
+
+# Lighting, Colonization, and Inequality 
+
+
 
 ## Bibliography
 
