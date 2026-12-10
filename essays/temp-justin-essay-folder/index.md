@@ -7,7 +7,7 @@ header-image: images/rancho-seco.jpg
 header-title: Nuclear Energy
 header-tier: banner
 header-position: center 38%
-thumbnail: images/smiley-face.jpg
+thumbnail: images/old-oil-derrick.htm
 summary: A Little smiley face for my first site edit!
 geo: [43.5197, -112.0469]
 placename: Argonne National Laboratory in Idaho
