@@ -122,7 +122,9 @@ Instead of just using light to see at night, people started using it to celebrat
 I wouldn't have originally connected something like a Roman oil lamp to politics. Butm looking at how lighting has changed over time has helped me understand how something that started as a way to see in the dark could eventually become a way for governments to show their power. 
 
 # Lighting, Colonization, and Inequality 
+Something that stood out to me throughout this class was how not everyone benefited from advancements in energy in the same way. Although electricity made people's lives easier, it also became a way for governments to show their power. 
 
+In Kirsten Endre's reading, "Plugged into the Good Life", she talks about how eletriity was introduced in 
 
 
 ## Bibliography
