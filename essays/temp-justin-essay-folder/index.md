@@ -7,7 +7,7 @@ header-image: images/rancho-seco.jpg
 header-title: Nuclear Energy
 header-tier: banner
 header-position: center 38%
-thumbnail: images/old-oil-derrick.htm
+thumbnail: images/oil-derrick.jpeg
 summary: The consequences that come from energy production
 geo: [43.5197, -112.0469]
 placename: Argonne National Laboratory in Idaho
