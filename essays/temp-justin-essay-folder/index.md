@@ -1,5 +1,5 @@
 ---
-title: My Essay Topic
+title: Energy consequences
 layout: base
 author: Justin Mirabal
 date: 2026-01-01
@@ -8,7 +8,7 @@ header-title: Nuclear Energy
 header-tier: banner
 header-position: center 38%
 thumbnail: images/old-oil-derrick.htm
-summary: A Little smiley face for my first site edit!
+summary: The consequences that come from energy production
 geo: [43.5197, -112.0469]
 placename: Argonne National Laboratory in Idaho
 medium: 
