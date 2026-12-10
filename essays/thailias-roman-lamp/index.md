@@ -124,8 +124,25 @@ I wouldn't have originally connected something like a Roman oil lamp to politics
 # Lighting, Colonization, and Inequality 
 Something that stood out to me throughout this class was how not everyone benefited from advancements in energy in the same way. Although electricity made people's lives easier, it also became a way for governments to show their power. 
 
-In Kirsten Endre's reading, "Plugged into the Good Life", she talks about how eletriity was introduced in 
+In Kirsten Endre's reading, "Plugged into the Good Life", she talks about how eletriity was introduced in Vietnam during French colonization. Electricity was mainly available in larger cities and government buildings, while access to electricity in people's homes was mostly limited to the French and wealthier groups of people (Endres, 2024, pp. 29-30). 
 
+This made me think about how we often talk about advancements in technology as something positive, but whose lives were actually being improved? Just because electricity was introduced didn't mean that everyone had access to it. 
+
+This also reminds me of Tania Murray Li's reading, "The Will to Improve". She talks about how programs intended to improve people's lives sometimes made other problems or overlooked existing inequalities (Li, 2007, pp. 1-4). I think this can also be applied to how governments provide access to energy. 
+
+When comparing this to the Roman oil lamp, I wonder how much things have actually changed. People living in ancient Rome needed to afford enough oil to keep their lamps burning, while people today need to afford their electricity bills. 
+
+Although our ways of producing light have changed, the social differences surrounding access to energy still exist. I think this shows that the history of energy isn't just about how technology has improved over time, but also about who gets to benefit from those improvements the most. 
+
+## Conclusion 
+
+When I first chose the Roman oil lamp, I didn't think I would be able to connect such a small object to so much of the readings from this class. I originally just wanted to learn how people were able to see at night before electricity. 
+
+However, this project helped me understand that lighting is connected to more than just being able to see. It is also connected to how people spend their time, how governments use their power, and who has access to certain resources. 
+
+Making the 3D model also helped me appreciate how people were able to use the materials around them to solve everyday problems. 
+
+I think it's easy to take something like electricity for granted because so many of us have grown up with it around. Learning about Roman oil lamps made me think more about what my own life would look like without it and how something as simple as a small flame could have made such a big difference in someone's life. 
 
 ## Bibliography
 
@@ -134,6 +151,8 @@ Amaranth Digital Humanities Studio @ UNM Amaranth  https://amaranth.unm.edu/
 Crossroads of culture, 400–1800 object spotlight #4 U-M LSA kelsey museum of archaeology  https://lsa.umich.edu/kelsey/exhibitions/special-exhibitions/big-object-spotlights/big-object-spotlight-4.html 
 
 Description and history of oil lamps Milwaukee Public Museum https://www.mpm.edu/research-collections/anthropology/anthropology-collections-research/mediterranean-oil-lamps/description-and-history-oil-lamps 
+
+Kirsten W. Endres, Plugged into the Good Life: Living Electrically through the Ages in Urban Vietnam (2024); Tania Murray Li, The Will to Improve (2007)
 
 Schwarzweiss Dienstleistungs GmbH Buy ancient oil lamp: Order now online: Roman Shop https://www.der-roemer-shop.de/Oil-Lamps 
 
