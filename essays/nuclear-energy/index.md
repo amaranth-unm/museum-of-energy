@@ -1,22 +1,23 @@
 ---
-title: Nuclear Energy
+title: Electrification of the Domestic Kitchen
 layout: base
 author: Sarah Santos
 date: 2026-01-01
-header-image: images/rancho-seco.jpg
-header-title: Nuclear Energy
+header-image: images/IMG_7876.jpeg
+header-title: Electrification of the Modern Kitchen 
 header-tier: banner
 header-position: center 38%
-thumbnail: images/first-four-bulbs.jpeg
+thumbnail: images/IMG_7876.jpeg
+The elctrification of Mexican Kitchens and it's impact on gender roles, domestic labor and Social inequality. 
 summary: The first four light bulbs powered by nuclear energy in 1951.
 geo: [43.5197, -112.0469]
-placename: Argonne National Laboratory in Idaho
-medium: 
-object-date: 1951
+placename: Mexico City, Mexico
+medium: 3D Printed model
+object-date: 1930's-1960's
 collection: 
 tags:
-  - nuclear
-  - civilian
+  - Electricity
+  - Domestic Labor 
 ---
 
 # Electrification of the Domestic kitchen 
