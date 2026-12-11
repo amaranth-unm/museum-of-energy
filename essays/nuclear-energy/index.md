@@ -52,21 +52,6 @@ Montaño, Diana. Electrifying Mexico : Technology and the Transformation of a Mo
 
 
 
-This is how you will create footnotes on your webpage.[^1]
-
-[^1]: Author, *Title* (Publisher, Year), 00.
-
-## Electrification of the Domestic Kitchen
-
-
-
-## 
-
-This is sample text that you will replace. Please note that, depending on the complexity of your object, the 3D printing can take any where from 6 hours-48 hours. The submission of the physical object that you printed, an image of which will be uploaded on the website, with an accompanying text of 1000-1200 words will be considered to be the final submission. 
-
-{% include typography/pullquote.html text="A pull quote lifts a line out of the argument so a reader scanning the page still meets it." %}
-
-Add as many sections as your webpage essay needs. Delete the ones it does not.
 
 ## 3D-Printed Kitchen Model
 {% include images/figure.html
@@ -89,6 +74,10 @@ image-width="75%"
 caption="Front view of the 3D-printed kitchen"
 %}
 
-## Bibliography
+## Bibliography 
+Montaño, Diana. Electrifying Mexico : Technology and the Transformation of a Modern City, University of Texas Press, 2021. ProQuest Ebook Central, http://ebookcentral.proquest.com/lib/unm/detail.action?docID=30196687.
+
+
+
 
 - Author. *Title*. Publisher, Year.
