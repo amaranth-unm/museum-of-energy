@@ -51,7 +51,26 @@ This is sample text that you will replace. Please note that, depending on the co
 
 Add as many sections as your webpage essay needs. Delete the ones it does not.
 
----
+## 3D-Printed Kitchen Model
+{% include images/figure.html
+image-path="images/IMG_7876.jpeg"
+image-width="75%"
+caption="Front view of the 3D-printed kitchen"
+%}
+
+
+{% include images/figure.html
+image-path="images/IMG_7877.jpeg"
+image-width="75%"
+caption="Front view of the 3D-printed kitchen"
+%}
+
+
+{% include images/figure.html
+image-path="images/IMG_7878.jpeg"
+image-width="75%"
+caption="Front view of the 3D-printed kitchen"
+%}
 
 ## Bibliography
 
