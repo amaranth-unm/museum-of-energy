@@ -8,9 +8,9 @@ header-title: Electrification of the Modern Kitchen
 header-tier: banner
 header-position: center 38%
 thumbnail: images/IMG_7876.jpeg
-The elctrification of Mexican Kitchens and it's impact on gender roles, domestic labor and Social inequality. 
-summary: 
-geo: {19.4326, -99.1332}
+Summary: The elctrification of Mexican Kitchens and it's impact on gender roles, domestic labor and Social inequality. 
+
+geo: [19.4326, -99.1332]
 placename: Mexico City, Mexico
 medium: 3D Printed model
 object-date: 1930's-1960's
