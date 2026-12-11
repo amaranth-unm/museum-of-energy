@@ -9,8 +9,8 @@ header-tier: banner
 header-position: center 38%
 thumbnail: images/IMG_7876.jpeg
 The elctrification of Mexican Kitchens and it's impact on gender roles, domestic labor and Social inequality. 
-summary: The first four light bulbs powered by nuclear energy in 1951.
-geo: [43.5197, -112.0469]
+summary: 
+geo: 
 placename: Mexico City, Mexico
 medium: 3D Printed model
 object-date: 1930's-1960's
