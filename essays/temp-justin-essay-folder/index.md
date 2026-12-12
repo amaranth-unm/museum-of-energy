@@ -87,19 +87,17 @@ With all the consequences that have come from energy, there is hope for a bright
   alt-text="Mine worker drilling for uranuim in New Mexico."
   caption="Mine worker drilling for uranuim in New Mexico. [In These Times](https://inthesetimes.com/article/uranium-mines-and-mills-reca-act/File:mine-worker.jpeg)"
 %}
+Hope may be held for the future regarding environmental crises, but there will still be consequences from the solutions as well. To address these problems, society must truly change its mentality beyond simply adopting a new short-term solution. Simply adapting to climate change will not be enough to meet the global humanitarian crisis that is already here and that will continue to worsen because of these imbalances. A shift in thinking in the relationship between man and nature will have to take place if real change is to happen. The methods that are used to find new greener alternatives to the ecological and environmental crises will come with their own consequences. This will require an acknowledgment that new solutions will come with these consequences. This will need a true shift in much of the world. Even within academia, conservation fields, and politics, these changes will need to be made. This is a massive ask from the world. It has been filled with consequences from human action, and getting humanity to agree on much of anything can be a truly monumental task. The consequences that will come from transition will come from resource extraction causing environmental damage. They will come from mine workers experiencing expierncing health issues and potentially terrible working conditions, as has been seen already in many mines required for renewable energy with currently no outlook for worker conditions improving in these mines over current ones, with acknowledgment from researchers that data is even lacking in this regard [^7]. The political discourse of energy and climate decisions has continued to leave less developed nations on the wayside, which have been harmed the most, and the potential for their involvement will also require a change within the international system of politics and economics. If humanity is to make change, it will need acknowledgment of the consequences that have come from energy in the past. To make change, humanity will have to acknowledge the consequences that will come in the future, while doing everything it can to minimize them. 
 
-
-
-{% include typography/pullquote.html text="A pull quote lifts a line out of the argument so a reader scanning the page still meets it." %}
-
-Add as many sections as your webpage essay needs. Delete the ones it does not.
-
+[^7]Mulloy, Karen B., et al., Renewable Energy and Occupational Health and Safety Research Directions: A White Paper from the Energy Summit, Denver Colorado, April 11–13, 2011 (Journal of Occupational and Environmental Medicine, 2012).
 ---
 
 ## Bibliography
 
 - Frantz, Patrícia, Francisca Rego, and Stela Barbas, Ecocentrism vs. Anthropocentrism: To the Core of the Dilemma to Overcome It (The Linacre Quarterly, 2025), 449–459
 - Stanford University, Oil (Understand Energy Learning Hub, 2026)
-- Borchert, William, et al., Air Pollution and Temperature: A Systematic Review of Ubiquitous Environmental Exposures and Sudden Cardiac Death (Current Environmental Health Reports, 2023), 490–500.
-- Kingham, David, 7 Ways Oil and Gas Drilling Is Bad for the Environment (The Wilderness Society, 2021).
-- U.S. Forest Service, Medicinal Botany (U.S. Department of Agriculture, n.d.).
+- Borchert, William, et al., Air Pollution and Temperature: A Systematic Review of Ubiquitous Environmental Exposures and Sudden Cardiac Death (Current Environmental Health Reports, 2023), 490–500
+- Kingham, David, 7 Ways Oil and Gas Drilling Is Bad for the Environment (The Wilderness Society, 2021)
+- U.S. Forest Service, Medicinal Botany (U.S. Department of Agriculture, n.d.)
+- Scientific American, Wind and Solar Energy Are Cheaper Than Electricity from Fossil Fuel Plants (Scientific American, n.d.)
+- Mulloy, Karen B., et al., Renewable Energy and Occupational Health and Safety Research Directions: A White Paper from the Energy Summit, Denver Colorado, April 11–13, 2011 (Journal of Occupational and Environmental Medicine, 2012)
