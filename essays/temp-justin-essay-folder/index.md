@@ -81,10 +81,10 @@ The preservation of wildlife and ecology is important both for anthropocentric a
 
 ## Problems in the future 
 {% include images/figure.html
-  image-path="images/1-of-4.jpg"
+  image-path="images/mine-worker.jpeg"
   image-width="55%"
-  alt-text="3D printed image of Oil Derrick, 1 of 4."
-  caption="3D printed image of Oil Derrick, 1 of 4. (File:1-of-4.jpg)"
+  alt-text="Mine worker drilling for uranuim in New Mexico."
+  caption="Mine worker drilling for uranuim in New Mexico. (File:mine-worker.jpeg)"
 %}
 
 
