@@ -22,10 +22,10 @@ tags:
 # My Essay Topic
 
 {% include images/figure.html
-  image-path="IMG_20261210_152530137_HDR.jpg"
+  image-path="1-of-4.jpg"
   image-width="55%"
   alt-text="3D printed image of Oil Derrick, 1 of 4."
-  caption="3D printed image of Oil Derrick, 1 of 4. (File:IMG_20261210_152530137_HDR.jpg), open access."
+  caption="3D printed image of Oil Derrick, 1 of 4. (File:IMG_20261210_152530137_HDR.jpg)"
 %}
 {% include images/figure.html
   image-path="images/first-four-bulbs.jpeg"
