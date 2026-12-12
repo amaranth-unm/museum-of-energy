@@ -69,7 +69,7 @@ The preservation of wildlife and ecology is important both for anthropocentric a
 [^4]:Kingham, David, 7 Ways Oil and Gas Drilling Is Bad for the Environment (The Wilderness Society, 2021).
 [^5]: U.S. Forest Service, Medicinal Botany (U.S. Department of Agriculture, n.d.).
 
-## What the future holds
+## Hope for the future
 {% include images/figure.html
   image-path="images/solar-and-wind-image.jpeg"
   image-width="55%"
