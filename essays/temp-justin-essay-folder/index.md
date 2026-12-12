@@ -29,24 +29,24 @@ tags:
 %}
 
 {% include images/figure.html
-  image-path="images/first-four-bulbs.jpeg"
+  image-path="images/2-of-4.jpg"
   image-width="55%"
-  alt-text="The first four light bulbs powered by nuclear energy in 1951."
-  caption="The first four light bulbs powered by nuclear energy in 1951. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_four_nuclear_lit_bulbs.jpeg), open access."
+  alt-text="3D printed image of Oil Derrick, 2 of 4."
+  caption="3D printed image of Oil Derrick, 2 of 4. (File:1-of-4.jpg)"
 %}
 
 {% include images/figure.html
-  image-path="images/first-four-bulbs.jpeg"
+  image-path="images/3-of-4.jpg"
   image-width="55%"
-  alt-text="The first four light bulbs powered by nuclear energy in 1951."
-  caption="The first four light bulbs powered by nuclear energy in 1951. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_four_nuclear_lit_bulbs.jpeg), open access."
+  alt-text="3D printed image of Oil Derrick, 3 of 4."
+  caption="3D printed image of Oil Derrick, 3 of 4. (File:1-of-4.jpg)"
 %}
 
 {% include images/figure.html
-  image-path="images/first-four-bulbs.jpeg"
+  image-path="images/4-of-4.jpg"
   image-width="55%"
-  alt-text="The first four light bulbs powered by nuclear energy in 1951."
-  caption="The first four light bulbs powered by nuclear energy in 1951. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_four_nuclear_lit_bulbs.jpeg), open access."
+  alt-text="3D printed image of Oil Derrick, 4 of 4."
+  caption="3D printed image of Oil Derrick, 4 of 4. (File:1-of-4.jpg)"
 %}
 
 This is sample content. Replace it with your essay, images about your topic, and at the end an image of your 3D-printed object. My name is Justin Mirabal
