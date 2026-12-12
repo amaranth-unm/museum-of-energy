@@ -71,11 +71,12 @@ The preservation of wildlife and ecology is important both for anthropocentric a
 
 ## What the future holds
 {% include images/figure.html
-  image-path="images/1-of-4.jpg"
+  image-path="images/solar-and-wind-image.jpeg"
   image-width="55%"
-  alt-text="3D printed image of Oil Derrick, 1 of 4."
-  caption="3D printed image of Oil Derrick, 1 of 4. (File:1-of-4.jpg)"
+  alt-text="Solar and wind energy example."
+  caption="Solar and wind energy example.[NRDC] (https://www.nrdc.org/stories/renewable-energy-clean-facts/File:solar-and-wind-image.jpeg)"
 %}
+
 
 
 ## Problems in the future 
