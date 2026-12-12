@@ -27,18 +27,21 @@ tags:
   alt-text="3D printed image of Oil Derrick, 1 of 4."
   caption="3D printed image of Oil Derrick, 1 of 4. (File:1-of-4.jpg)"
 %}
+
 {% include images/figure.html
   image-path="images/first-four-bulbs.jpeg"
   image-width="55%"
   alt-text="The first four light bulbs powered by nuclear energy in 1951."
   caption="The first four light bulbs powered by nuclear energy in 1951. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_four_nuclear_lit_bulbs.jpeg), open access."
 %}
+
 {% include images/figure.html
   image-path="images/first-four-bulbs.jpeg"
   image-width="55%"
   alt-text="The first four light bulbs powered by nuclear energy in 1951."
   caption="The first four light bulbs powered by nuclear energy in 1951. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_four_nuclear_lit_bulbs.jpeg), open access."
 %}
+
 {% include images/figure.html
   image-path="images/first-four-bulbs.jpeg"
   image-width="55%"
