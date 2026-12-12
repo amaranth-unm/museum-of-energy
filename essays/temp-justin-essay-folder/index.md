@@ -21,6 +21,31 @@ tags:
 
 # My Essay Topic
 
+{% include images/figure.html
+  image-path="images/first-four-bulbs.jpeg"
+  image-width="55%"
+  alt-text="3D printed image of Oil Derrick, 1 of 4."
+  caption="3D printed image of Oil Derrick, 1 of 4. (File:IMG_20261210_152530137_HDR.jpg), open access."
+%}
+{% include images/figure.html
+  image-path="images/first-four-bulbs.jpeg"
+  image-width="55%"
+  alt-text="The first four light bulbs powered by nuclear energy in 1951."
+  caption="The first four light bulbs powered by nuclear energy in 1951. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_four_nuclear_lit_bulbs.jpeg), open access."
+%}
+{% include images/figure.html
+  image-path="images/first-four-bulbs.jpeg"
+  image-width="55%"
+  alt-text="The first four light bulbs powered by nuclear energy in 1951."
+  caption="The first four light bulbs powered by nuclear energy in 1951. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_four_nuclear_lit_bulbs.jpeg), open access."
+%}
+{% include images/figure.html
+  image-path="images/first-four-bulbs.jpeg"
+  image-width="55%"
+  alt-text="The first four light bulbs powered by nuclear energy in 1951."
+  caption="The first four light bulbs powered by nuclear energy in 1951. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_four_nuclear_lit_bulbs.jpeg), open access."
+%}
+
 This is sample content. Replace it with your essay, images about your topic, and at the end an image of your 3D-printed object. My name is Justin Mirabal
 
 {% include images/figure.html
