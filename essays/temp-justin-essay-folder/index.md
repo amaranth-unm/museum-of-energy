@@ -84,8 +84,9 @@ The preservation of wildlife and ecology is important both for anthropocentric a
   image-path="images/mine-worker.jpeg"
   image-width="55%"
   alt-text="Mine worker drilling for uranuim in New Mexico."
-  caption="Mine worker drilling for uranuim in New Mexico. (File:mine-worker.jpeg)"
+  caption="Mine worker drilling for uranuim in New Mexico. [In These Times](https://inthesetimes.com/article/uranium-mines-and-mills-reca-act/File:mine-worker.jpeg)"
 %}
+
 
 
 {% include typography/pullquote.html text="A pull quote lifts a line out of the argument so a reader scanning the page still meets it." %}
