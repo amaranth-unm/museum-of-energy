@@ -22,7 +22,7 @@ tags:
 # My Essay Topic
 
 {% include images/figure.html
-  image-path="1-of-4.jpg"
+  image-path="images/1-of-4.jpg"
   image-width="55%"
   alt-text="3D printed image of Oil Derrick, 1 of 4."
   caption="3D printed image of Oil Derrick, 1 of 4. (File:1-of-4.jpg)"
