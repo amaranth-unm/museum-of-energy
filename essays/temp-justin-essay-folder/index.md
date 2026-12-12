@@ -49,7 +49,7 @@ tags:
   caption="3D printed image of Oil Derrick, 4 of 4. (File:1-of-4.jpg)"
 %}
 
-Over time, societies have continued developing and becoming increasingly complex. From this complexity and development, there has been an increasing need for energy production. Societies have met energy needs through a wide array of sources. These sources change as technology changes, to accommodate greater energy demand, to produce cheaper energy, for national security reasons, and for many more reasons. Meeting energy needs requires a lot of different steps, from resource extraction to power plants to energy transmission to where energy is used. In many places, these actions require large-scale state action and infrastructure for projects to be carried out to meet energy demand. In many instances, these projects have been used even as political posturing and to show how prosperous a nation is and how unified a nation is (Socialist energy footnote).   
+Over time, societies have continued developing and becoming increasingly complex. From this complexity and development, there has been an increasing need for energy production. Societies have met energy needs through a wide array of sources. These sources change as technology changes, to accommodate greater energy demand, to produce cheaper energy, for national security reasons, and for many more reasons. Meeting energy needs requires a lot of different steps, from resource extraction to power plants to energy transmission to where energy is used. In many places, these actions require large-scale state action and infrastructure for projects to be carried out to meet energy demand. In many instances, these projects have been used even as political posturing and to show how prosperous a nation is and how unified a nation is.   
 
 Energy needs, and the energy production needed to satisfy them, have come with great consequences. Generally, when humans think of consequences, it is from an anthropocentric worldview. This is the view that the world is centered around human beings, and the only needs that matter are those that concern humans. This is in contrast with the idea of ecocentrism. Ecocentrism views humans as only being a part of a greater ecological system and holds that if humans do wish to flourish within the world, they need to recognize this fact and that they live within the environment instead of simply controlling it[^1] . This thinking does a great disservice to mankind as well. Consequences for mankind come out of environmental damage, and this damage is also unevenly distributed across different economic and social groups.  
 
@@ -69,19 +69,23 @@ The preservation of wildlife and ecology is important both for anthropocentric a
 [^4]:Kingham, David, 7 Ways Oil and Gas Drilling Is Bad for the Environment (The Wilderness Society, 2021).
 [^5]: U.S. Forest Service, Medicinal Botany (U.S. Department of Agriculture, n.d.).
 
-This is sample text that you will replace. Your essay on a particular topic in the History of Energy will explain the background and the object you chose to 3D print. The assignment has been designed with twofold intent in mind. First, quite simply the idea is to introduce students to digital humanities and its potential in learning and pedagogical skill set in a upper division class. Second, students will be encouraged to consider the modes and mediums through which a traditional research paper, and all the skills that go into it, can be transferred to other aspects of critical analysis. Students will consider a particular object – the precise nature and shape of which will be decided in consultation with the class instructor – and how it embodies some of the salient themes in this class on history of energy. The object could be specific to a particular society, culture or form of technology but must explore an illustrative example of a history that has not been covered in this class. 
-
-
-
-
-
-This is sample text that you will replace. You will be expected to think about an object to your topic in the History of Energy. Then you will trace online an image that could best help generate a 3D printed object. Your own website will be under construction and published via GitHub. 
-
 ## What the future holds
-
+{% include images/figure.html
+  image-path="images/1-of-4.jpg"
+  image-width="55%"
+  alt-text="3D printed image of Oil Derrick, 1 of 4."
+  caption="3D printed image of Oil Derrick, 1 of 4. (File:1-of-4.jpg)"
+%}
 
 
 ## Problems in the future 
+{% include images/figure.html
+  image-path="images/1-of-4.jpg"
+  image-width="55%"
+  alt-text="3D printed image of Oil Derrick, 1 of 4."
+  caption="3D printed image of Oil Derrick, 1 of 4. (File:1-of-4.jpg)"
+%}
+
 
 {% include typography/pullquote.html text="A pull quote lifts a line out of the argument so a reader scanning the page still meets it." %}
 
@@ -91,4 +95,8 @@ Add as many sections as your webpage essay needs. Delete the ones it does not.
 
 ## Bibliography
 
-- Author. *Title*. Publisher, Year.
+- Frantz, Patrícia, Francisca Rego, and Stela Barbas, Ecocentrism vs. Anthropocentrism: To the Core of the Dilemma to Overcome It (The Linacre Quarterly, 2025), 449–459
+- Stanford University, Oil (Understand Energy Learning Hub, 2026)
+- Borchert, William, et al., Air Pollution and Temperature: A Systematic Review of Ubiquitous Environmental Exposures and Sudden Cardiac Death (Current Environmental Health Reports, 2023), 490–500.
+- Kingham, David, 7 Ways Oil and Gas Drilling Is Bad for the Environment (The Wilderness Society, 2021).
+- U.S. Forest Service, Medicinal Botany (U.S. Department of Agriculture, n.d.).
