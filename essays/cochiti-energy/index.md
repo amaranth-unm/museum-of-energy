@@ -3,11 +3,11 @@ title: The Energy of Cochiti Lake
 layout: base
 author: Justin Garcia
 date: 2026-01-01
-header-image: essays/cochiti-energy/images/cochiti-west-drawling.png
+header-image: images/cochiti-west-drawling.png
 header-title: Water's Energy
 header-tier: banner
 header-position: center 38%
-thumbnail: images/first-four-bulbs.jpeg
+thumbnail: images/cochiti-west-drawling.png
 summary: Making Cochiti lake required making the land legible.
 geo: [43.5197, -112.0469]
 placename: Rio Grande, New Mexico
